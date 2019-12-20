@@ -2,6 +2,7 @@ Using SBT, add the following lines:
 
 `resolvers += "jitpack" at "https://jitpack.io"`
 
-`libraryDependencies += "com.github.blackcrowsys" % "Crimson" % "master-SNAPSHOT"`
+`libraryDependencies += "com.github.blackcrowsys" % "Crimson" % "<Version>"`
 
-Please note that the release version will change once there is a release candidate.
+### Current Release
+1.0.0. First Release
